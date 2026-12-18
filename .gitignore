@@ -1,0 +1,13 @@
+# Generated release archives and local Python/Blender artifacts
+/dist/
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+.pytest_cache/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Local Blender render plates; the final demo files are versioned
+/demo/.work/
+/demo/.frames/
